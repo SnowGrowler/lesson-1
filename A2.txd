@@ -1,0 +1,8 @@
+Algoritham for a sum of two numbers
+Step 1. Start
+Step 2. create 3 variables: a b and sum
+Step 3. store a and b with respected values
+Step 4. preform operation of addition and store the result in the sum variable
+sum---->a+b
+Step 5. display/print the result
+Step 6. End
